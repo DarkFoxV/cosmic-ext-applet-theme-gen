@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Wallpaper Theme Generator
+Comment=Generate a COSMIC theme from the current wallpaper
+Type=Application
+Icon=com.darkfox.CosmicThemeGen
+Exec=cosmic-ext-applet-theme-gen %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC;Wallpaper;Theme;
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
